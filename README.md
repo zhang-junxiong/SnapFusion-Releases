@@ -2,11 +2,11 @@
 
 Windows x64 本地截图、标注和贴图工具。
 
-**Windows x64 预览版 1.0.2-ux.17**
+**Windows x64 预览版 1.0.2-ux.18**
 
-[下载安装版（EXE，推荐）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.17/SnapFusion-1.0.2-ux.17-win-x64-setup.exe) · [下载便携版（ZIP）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.17/SnapFusion-1.0.2-ux.17-win-x64.zip) · [查看所有版本](https://github.com/zhang-junxiong/SnapFusion-Releases/releases)
+[下载安装版（EXE，推荐）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.18/SnapFusion-1.0.2-ux.18-win-x64-setup.exe) · [下载便携版（ZIP）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.18/SnapFusion-1.0.2-ux.18-win-x64.zip) · [查看所有版本](https://github.com/zhang-junxiong/SnapFusion-Releases/releases)
 
-此仓库仅分发程序包与使用说明，源代码保留在私有仓库中。当前提供预览版本；请查看各版本说明中的验证范围和已知限制。
+这里提供程序包与使用说明，源代码见 [SnapFusion](https://github.com/zhang-junxiong/SnapFusion)。本版启动截图和松开选区后仍可能有短暂等待，详见[本版说明与已知限制](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/tag/v1.0.2-ux.18)。
 
 ## 首次使用
 
