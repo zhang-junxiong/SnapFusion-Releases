@@ -2,11 +2,11 @@
 
 Windows x64 本地截图、标注和贴图工具。
 
-**Windows x64 预览版 1.0.2-ux.18**
+**Windows x64 预览版 1.0.2-ux.19**
 
-[下载安装版（EXE，推荐）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.18/SnapFusion-1.0.2-ux.18-win-x64-setup.exe) · [下载便携版（ZIP）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.18/SnapFusion-1.0.2-ux.18-win-x64.zip) · [查看所有版本](https://github.com/zhang-junxiong/SnapFusion-Releases/releases)
+[下载安装版（EXE，推荐）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.19/SnapFusion-1.0.2-ux.19-win-x64-setup.exe) · [下载便携版（ZIP）](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/download/v1.0.2-ux.19/SnapFusion-1.0.2-ux.19-win-x64.zip) · [查看所有版本](https://github.com/zhang-junxiong/SnapFusion-Releases/releases)
 
-这里提供程序包与使用说明，源代码见 [SnapFusion](https://github.com/zhang-junxiong/SnapFusion)。本版启动截图和松开选区后仍可能有短暂等待，详见[本版说明与已知限制](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/tag/v1.0.2-ux.18)。
+这里提供程序包与使用说明，源代码见 [SnapFusion](https://github.com/zhang-junxiong/SnapFusion)。本版改善截图响应和历史保存，新增批量导出、长图分段识别、AI 发送前核对和 3 秒试录。详见[本版说明与已知限制](https://github.com/zhang-junxiong/SnapFusion-Releases/releases/tag/v1.0.2-ux.19)。
 
 ## 首次使用
 
